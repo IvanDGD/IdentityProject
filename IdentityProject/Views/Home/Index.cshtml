@@ -6,12 +6,12 @@
 {
     <p>@User.Identity.Name</p>
 
-    <a asp-controller="Roles" asp-action="Index">Роли</a>
-    <a asp-controller="Users" asp-action="Index">Пользователи</a>
-
     <form method="post" asp-controller="Account" asp-action="Logout">
         <input type="submit" value="Выход" />
     </form>
+    <a asp-controller="Users" asp-action="Index">Пользователи</a>
+    <a asp-controller="Roles" asp-action="Index">Роли</a>
+    <a asp-controller="Account" asp-action="ForgotPassword">Забыл пароль</a>
 }
 else
 {
